@@ -1,7 +1,7 @@
 const ADULT_LINKS = new Set(["x", "patreon", "fanvue"]);
 
 // links.js sits in assets/js/, so two folders up is this site's own root, wherever it is hosted or opened.
-const SITE_ROOT = new URL("../../", document.querySelector('script[src$="links.js"]').src);
+const SITE_ROOT = new URL("../../", document.querySelector('script[src*="/js/links.js"]').src);
 
 /** Tag web links so each platform's stats show the visit came from this site. */
 function tagged(key) {
