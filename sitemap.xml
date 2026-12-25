@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lexisinclaire.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/og.jpg</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/bundle-1.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/bundle-2.webp</image:loc></image:image>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://lexisinclaire.com/gallery.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-01.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-02.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-03.webp</image:loc></image:image>
@@ -30,8 +30,6 @@
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-17.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-18.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/gallery-19.webp</image:loc></image:image>
-    <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-1.webp</image:loc></image:image>
-    <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-2.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-3.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-4.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-5.webp</image:loc></image:image>
@@ -47,7 +45,6 @@
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-15.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-16.webp</image:loc></image:image>
     <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-17.webp</image:loc></image:image>
-    <image:image><image:loc>https://lexisinclaire.com/assets/img/duo-18.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://lexisinclaire.com/terms.html</loc>
