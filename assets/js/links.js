@@ -15,9 +15,6 @@ const LINKS = {
 
   heartandsol: "https://www.myheartandsol.com/",
 
-  // Contact form: FormSubmit emails each message to this address, so it never appears on the page.
-  // After activating, swap the address for the random string FormSubmit gives you.
-  form: "https://formsubmit.co/ajax/digitalstoneai@gmail.com",
 
   gumroad: "https://pinkstonestudio.gumroad.com/", // the PinkStone Studio store, all packs
   instagram: "https://www.instagram.com/daydreamlexi",

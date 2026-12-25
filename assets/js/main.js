@@ -126,51 +126,6 @@ function setupClips() {
   document.querySelectorAll(".roll-grid video").forEach((video) => watcher.observe(video));
 }
 
-/** Contact links open a short form; FormSubmit (LINKS.form) emails it on, so the address never shows. */
-function setupContact() {
-  const box = document.getElementById("contact");
-  const form = box.querySelector("form");
-  const status = box.querySelector(".contact-status");
-  const send = box.querySelector("[type=submit]");
-  let closing;
-
-  document.addEventListener("click", (event) => {
-    const link = event.target.closest("[data-contact]");
-    if (!link) return;
-    event.preventDefault();
-    form.topic.value = link.dataset.contact;
-    clearTimeout(closing);
-    status.textContent = "";
-    box.showModal();
-  });
-  box.querySelectorAll(".contact-cancel, .contact-close").forEach((button) => button.addEventListener("click", () => box.close()));
-
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    const data = new FormData(form);
-    data.set("_subject", `Lexi site: ${data.get("topic")}`);
-    status.textContent = "Sending...";
-    send.disabled = true; // one press, one message
-    if (await sendForm(LINKS.form, data)) {
-      form.reset();
-      status.textContent = "Thanks! Your message is on its way.";
-      closing = setTimeout(() => box.close(), 2500);
-    } else {
-      status.textContent = "That didn't send. Please try again in a minute.";
-    }
-    send.disabled = false;
-  });
-}
-
-/** Send a form to FormSubmit. It can refuse a message and still answer 200, so read its own success flag. */
-async function sendForm(url, data) {
-  const response = await fetch(url, { method: "POST", headers: { Accept: "application/json" }, body: data }).catch(() => null);
-  const result = await response?.json().catch(() => null);
-  if (String(result?.success) === "true") return true;
-  console.warn("Form not sent:", result?.message ?? "no answer from FormSubmit");
-  return false;
-}
-
 /**
  * Discourage saving photos and clips: no right-click or long-press menu and no dragging on media,
  * no download or picture-in-picture button on clips. Delegated, so media added later is covered too.
@@ -188,7 +143,6 @@ function protectMedia() {
 protectMedia(); // first, so a later error cannot skip it
 applyLinks();
 setupAgeGate();
-setupContact();
 setupLightbox();
 setupClips();
 addEventListener("load", () => document.documentElement.classList.add("is-loaded"));
